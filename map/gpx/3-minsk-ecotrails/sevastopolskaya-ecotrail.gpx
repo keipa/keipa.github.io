@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Sevastopolskaya ecotrail</name>
+    <desc>Forest-park trail with eco art installations and flora/fauna stands in Sevastopol Park.
+Research says: 2.0 km. Generated track: 1.06 km, ascent ~0 m (loop).
+Geometry: BRouter 'hiking-beta' routing on OSM through 7 points.
+Notes: Routed through the 10 mapped info boards of the trail.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <time>2026-12-19T13:27:41Z</time>
+    <keywords>Minsk, walking, minsk ecotrails</keywords>
+    <bounds minlat="53.941962" minlon="27.610273" maxlat="53.944026" maxlon="27.616373"/>
+  </metadata>
+  <wpt lat="53.94197" lon="27.61025">
+    <name>Sevastopolskaya ecotrail</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Sevastopolskaya ecotrail</name>
+    <cmt>Экасцежка Севастопальская</cmt>
+    <desc>Forest-park trail with eco art installations and flora/fauna stands in Sevastopol Park.
+Research says: 2.0 km. Generated track: 1.06 km, ascent ~0 m (loop).
+Geometry: BRouter 'hiking-beta' routing on OSM through 7 points.
+Notes: Routed through the 10 mapped info boards of the trail.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="53.941962" lon="27.610273"><ele>230.4</ele></trkpt>
+      <trkpt lat="53.941991" lon="27.610297"><ele>230.4</ele></trkpt>
+      <trkpt lat="53.942337" lon="27.610599"><ele>230.4</ele></trkpt>
+      <trkpt lat="53.942682" lon="27.610897"><ele>230.8</ele></trkpt>
+      <trkpt lat="53.942694" lon="27.610908"><ele>231.1</ele></trkpt>
+      <trkpt lat="53.94293" lon="27.612218"><ele>230.5</ele></trkpt>
+      <trkpt lat="53.942941" lon="27.612283"><ele>230.5</ele></trkpt>
+      <trkpt lat="53.94293" lon="27.612218"><ele>230.2</ele></trkpt>
+      <trkpt lat="53.943561" lon="27.612681"><ele>229.9</ele></trkpt>
+      <trkpt lat="53.943592" lon="27.612708"><ele>229.9</ele></trkpt>
+      <trkpt lat="53.943561" lon="27.612681"><ele>229.9</ele></trkpt>
+      <trkpt lat="53.943218" lon="27.613759"><ele>228.2</ele></trkpt>
+      <trkpt lat="53.943452" lon="27.614573"><ele>228.7</ele></trkpt>
+      <trkpt lat="53.943802" lon="27.615072"><ele>228.9</ele></trkpt>
+      <trkpt lat="53.943961" lon="27.615319"><ele>229.1</ele></trkpt>
+      <trkpt lat="53.944026" lon="27.615303"><ele>229.1</ele></trkpt>
+      <trkpt lat="53.943961" lon="27.615319"><ele>229.1</ele></trkpt>
+      <trkpt lat="53.943809" lon="27.615835"><ele>229.0</ele></trkpt>
+      <trkpt lat="53.943765" lon="27.61601"><ele>229.0</ele></trkpt>
+      <trkpt lat="53.943678" lon="27.616373"><ele>228.9</ele></trkpt>
+      <trkpt lat="53.94361" lon="27.616325"><ele>228.9</ele></trkpt>
+      <trkpt lat="53.943405" lon="27.615755"><ele>228.9</ele></trkpt>
+      <trkpt lat="53.943227" lon="27.615339"><ele>228.9</ele></trkpt>
+      <trkpt lat="53.943186" lon="27.615243"><ele>229.1</ele></trkpt>
+      <trkpt lat="53.943194" lon="27.614838"><ele>228.8</ele></trkpt>
+      <trkpt lat="53.943181" lon="27.614431"><ele>229.0</ele></trkpt>
+      <trkpt lat="53.943167" lon="27.613973"><ele>229.2</ele></trkpt>
+      <trkpt lat="53.943165" lon="27.613872"><ele>229.2</ele></trkpt>
+      <trkpt lat="53.943218" lon="27.613759"><ele>229.4</ele></trkpt>
+      <trkpt lat="53.94309" lon="27.613135"><ele>230.4</ele></trkpt>
+      <trkpt lat="53.94293" lon="27.612218"><ele>232.0</ele></trkpt>
+      <trkpt lat="53.942694" lon="27.610908"><ele>230.6</ele></trkpt>
+      <trkpt lat="53.942337" lon="27.610599"><ele>229.9</ele></trkpt>
+      <trkpt lat="53.941991" lon="27.610297"><ele>229.9</ele></trkpt>
+      <trkpt lat="53.941962" lon="27.610273"><ele>229.9</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

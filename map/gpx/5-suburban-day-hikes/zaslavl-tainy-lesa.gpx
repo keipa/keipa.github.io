@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Tainy Lesa (Secrets of the Forest) ecotrail, Zaslavl</name>
+    <desc>2025 forestry trail with a forest-mythology museum and a Stalin Line pillbox; links to the Zamechak hillfort.
+Research says: ~1 h walk, 26 stations. Generated track: 2.08 km, ascent ~20 m (loop).
+Geometry: loop of ~2.0 km generated on the local OSM footpath network.
+Notes: APPROXIMATE: OSM has no trail object. The trail runs through the Zaslavl forestry woods (26 stations, about 1 h). This ~2 km loop is generated on the forest tracks nearest the published trailhead, which is marked ~0.5 km north-west across the P65. Verify on site.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <time>2026-12-19T13:49:24Z</time>
+    <keywords>Minsk, walking, suburban day hikes</keywords>
+    <bounds minlat="53.9852617" minlon="27.2960291" maxlat="53.9931464" maxlon="27.2996017"/>
+  </metadata>
+  <wpt lat="53.9931464" lon="27.2962502">
+    <name>Start</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="53.99676" lon="27.2923">
+    <name>Tainy Lesa trailhead (published)</name>
+    <desc>Zaslavl forestry; coordinates from my-places.by</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="53.99685" lon="27.29176">
+    <name>Pillbox No. 115 (Stalin Line)</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Tainy Lesa (Secrets of the Forest) ecotrail, Zaslavl</name>
+    <cmt>Экатрапа «Тайны лесу»</cmt>
+    <desc>2025 forestry trail with a forest-mythology museum and a Stalin Line pillbox; links to the Zamechak hillfort.
+Research says: ~1 h walk, 26 stations. Generated track: 2.08 km, ascent ~20 m (loop).
+Geometry: loop of ~2.0 km generated on the local OSM footpath network.
+Notes: APPROXIMATE: OSM has no trail object. The trail runs through the Zaslavl forestry woods (26 stations, about 1 h). This ~2 km loop is generated on the forest tracks nearest the published trailhead, which is marked ~0.5 km north-west across the P65. Verify on site.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="53.9931464" lon="27.2962502"><ele>218.9</ele></trkpt>
+      <trkpt lat="53.9930541" lon="27.2962754"><ele>219.1</ele></trkpt>
+      <trkpt lat="53.9929697" lon="27.2963342"><ele>219.2</ele></trkpt>
+      <trkpt lat="53.9929121" lon="27.2963986"><ele>219.4</ele></trkpt>
+      <trkpt lat="53.9928562" lon="27.2965139"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9928183" lon="27.2965997"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9927868" lon="27.2966547"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9927387" lon="27.2967111"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9926662" lon="27.2967821"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9925345" lon="27.2968653"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9924391" lon="27.2969189"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9923666" lon="27.2969484"><ele>219.6</ele></trkpt>
+      <trkpt lat="53.9922302" lon="27.2970276"><ele>219.7</ele></trkpt>
+      <trkpt lat="53.992156" lon="27.2970678"><ele>219.7</ele></trkpt>
+      <trkpt lat="53.992093" lon="27.2970892"><ele>219.7</ele></trkpt>
+      <trkpt lat="53.9919424" lon="27.2971035"><ele>219.7</ele></trkpt>
+      <trkpt lat="53.9917374" lon="27.2970541"><ele>219.6</ele></trkpt>
+      <trkpt lat="53.9915166" lon="27.2970255"><ele>219.3</ele></trkpt>
+      <trkpt lat="53.991326" lon="27.2969969"><ele>218.8</ele></trkpt>
+      <trkpt lat="53.9912249" lon="27.2969739"><ele>218.7</ele></trkpt>
+      <trkpt lat="53.9911981" lon="27.2969565"><ele>218.5</ele></trkpt>
+      <trkpt lat="53.9911737" lon="27.296935"><ele>218.5</ele></trkpt>
+      <trkpt lat="53.9911003" lon="27.2968613"><ele>218.4</ele></trkpt>
+      <trkpt lat="53.9910443" lon="27.2968183"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.9909314" lon="27.2967731"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.9908192" lon="27.2967144"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.9907329" lon="27.2966856"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.990649" lon="27.2966794"><ele>218.2</ele></trkpt>
+      <trkpt lat="53.9905772" lon="27.2966795"><ele>218.2</ele></trkpt>
+      <trkpt lat="53.9905263" lon="27.2966735"><ele>218.4</ele></trkpt>
+      <trkpt lat="53.9904065" lon="27.2966231"><ele>218.4</ele></trkpt>
+      <trkpt lat="53.9903576" lon="27.2965991"><ele>218.4</ele></trkpt>
+      <trkpt lat="53.9903121" lon="27.2965847"><ele>218.4</ele></trkpt>
+      <trkpt lat="53.9902614" lon="27.2965541"><ele>218.4</ele></trkpt>
+      <trkpt lat="53.99018" lon="27.296473"><ele>218.4</ele></trkpt>
+      <trkpt lat="53.9902946" lon="27.2973075"><ele>219.8</ele></trkpt>
+      <trkpt lat="53.9905336" lon="27.2983765"><ele>228.3</ele></trkpt>
+      <trkpt lat="53.989968" lon="27.2987692"><ele>231.2</ele></trkpt>
+      <trkpt lat="53.9898366" lon="27.2989494"><ele>232.0</ele></trkpt>
+      <trkpt lat="53.98968" lon="27.2996017"><ele>234.1</ele></trkpt>
+      <trkpt lat="53.9892125" lon="27.2994462"><ele>235.1</ele></trkpt>
+      <trkpt lat="53.9890033" lon="27.2991796"><ele>235.7</ele></trkpt>
+      <trkpt lat="53.9889683" lon="27.299007"><ele>236.1</ele></trkpt>
+      <trkpt lat="53.9885691" lon="27.2987784"><ele>236.5</ele></trkpt>
+      <trkpt lat="53.9881589" lon="27.2986479"><ele>237.6</ele></trkpt>
+      <trkpt lat="53.9876181" lon="27.2986522"><ele>238.7</ele></trkpt>
+      <trkpt lat="53.9870773" lon="27.2987273"><ele>238.0</ele></trkpt>
+      <trkpt lat="53.9865194" lon="27.2986082"><ele>235.7</ele></trkpt>
+      <trkpt lat="53.9859806" lon="27.298351"><ele>231.3</ele></trkpt>
+      <trkpt lat="53.9852617" lon="27.2979583"><ele>225.9</ele></trkpt>
+      <trkpt lat="53.9855764" lon="27.2971052"><ele>224.8</ele></trkpt>
+      <trkpt lat="53.9857764" lon="27.2969451"><ele>225.0</ele></trkpt>
+      <trkpt lat="53.9860172" lon="27.296822"><ele>224.9</ele></trkpt>
+      <trkpt lat="53.9862111" lon="27.2966579"><ele>224.8</ele></trkpt>
+      <trkpt lat="53.9864249" lon="27.2964736"><ele>225.1</ele></trkpt>
+      <trkpt lat="53.9866205" lon="27.2963375"><ele>225.2</ele></trkpt>
+      <trkpt lat="53.9869129" lon="27.2961982"><ele>225.0</ele></trkpt>
+      <trkpt lat="53.9871241" lon="27.2961233"><ele>224.8</ele></trkpt>
+      <trkpt lat="53.98736" lon="27.2960874"><ele>224.2</ele></trkpt>
+      <trkpt lat="53.987485" lon="27.2960808"><ele>223.9</ele></trkpt>
+      <trkpt lat="53.9876836" lon="27.2960642"><ele>223.7</ele></trkpt>
+      <trkpt lat="53.9880319" lon="27.2960426"><ele>223.0</ele></trkpt>
+      <trkpt lat="53.9883173" lon="27.2960344"><ele>222.6</ele></trkpt>
+      <trkpt lat="53.988647" lon="27.2960291"><ele>221.9</ele></trkpt>
+      <trkpt lat="53.9890007" lon="27.2960811"><ele>221.6</ele></trkpt>
+      <trkpt lat="53.989334" lon="27.2961468"><ele>221.0</ele></trkpt>
+      <trkpt lat="53.9895527" lon="27.2962075"><ele>219.6</ele></trkpt>
+      <trkpt lat="53.9898424" lon="27.2963165"><ele>219.2</ele></trkpt>
+      <trkpt lat="53.99018" lon="27.296473"><ele>218.7</ele></trkpt>
+      <trkpt lat="53.9902614" lon="27.2965541"><ele>218.4</ele></trkpt>
+      <trkpt lat="53.9903121" lon="27.2965847"><ele>218.4</ele></trkpt>
+      <trkpt lat="53.9903576" lon="27.2965991"><ele>218.5</ele></trkpt>
+      <trkpt lat="53.9904065" lon="27.2966231"><ele>218.5</ele></trkpt>
+      <trkpt lat="53.9905263" lon="27.2966735"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.9905772" lon="27.2966795"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.990649" lon="27.2966794"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.9907329" lon="27.2966856"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.9908192" lon="27.2967144"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.9909314" lon="27.2967731"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.9910443" lon="27.2968183"><ele>218.3</ele></trkpt>
+      <trkpt lat="53.9911003" lon="27.2968613"><ele>218.4</ele></trkpt>
+      <trkpt lat="53.9911737" lon="27.296935"><ele>218.5</ele></trkpt>
+      <trkpt lat="53.9911981" lon="27.2969565"><ele>218.5</ele></trkpt>
+      <trkpt lat="53.9912249" lon="27.2969739"><ele>218.7</ele></trkpt>
+      <trkpt lat="53.991326" lon="27.2969969"><ele>218.8</ele></trkpt>
+      <trkpt lat="53.9915166" lon="27.2970255"><ele>219.3</ele></trkpt>
+      <trkpt lat="53.9917374" lon="27.2970541"><ele>219.6</ele></trkpt>
+      <trkpt lat="53.9919424" lon="27.2971035"><ele>219.7</ele></trkpt>
+      <trkpt lat="53.992093" lon="27.2970892"><ele>219.7</ele></trkpt>
+      <trkpt lat="53.992156" lon="27.2970678"><ele>219.7</ele></trkpt>
+      <trkpt lat="53.9922302" lon="27.2970276"><ele>219.7</ele></trkpt>
+      <trkpt lat="53.9923666" lon="27.2969484"><ele>219.6</ele></trkpt>
+      <trkpt lat="53.9924391" lon="27.2969189"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9925345" lon="27.2968653"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9926662" lon="27.2967821"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9927387" lon="27.2967111"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9927868" lon="27.2966547"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9928183" lon="27.2965997"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9928562" lon="27.2965139"><ele>219.5</ele></trkpt>
+      <trkpt lat="53.9929121" lon="27.2963986"><ele>219.4</ele></trkpt>
+      <trkpt lat="53.9929697" lon="27.2963342"><ele>219.2</ele></trkpt>
+      <trkpt lat="53.9930541" lon="27.2962754"><ele>219.1</ele></trkpt>
+      <trkpt lat="53.9931464" lon="27.2962502"><ele>218.9</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

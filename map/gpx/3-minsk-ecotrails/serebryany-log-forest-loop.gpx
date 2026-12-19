@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Serebryany Log forest loop</name>
+    <desc>Short woodland loop in Serebryany Log (the left fork from the Gorod Ptits entrance).
+Research says: 700-800 m. Generated track: 0.74 km, ascent ~7 m (loop).
+Geometry: loop of ~0.75 km generated on the local OSM footpath network.
+Notes: APPROXIMATE: the research gives no mapped geometry and OSM has no trail object here, so this track is routed between best-known points. Verify on site.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <time>2026-12-19T13:48:35Z</time>
+    <keywords>Minsk, walking, minsk ecotrails</keywords>
+    <bounds minlat="53.8617473" minlon="27.5819608" maxlat="53.8649746" maxlon="27.5832721"/>
+  </metadata>
+  <wpt lat="53.8649746" lon="27.5819608">
+    <name>Start</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Serebryany Log forest loop</name>
+    <cmt>Сярэбраны Лог</cmt>
+    <desc>Short woodland loop in Serebryany Log (the left fork from the Gorod Ptits entrance).
+Research says: 700-800 m. Generated track: 0.74 km, ascent ~7 m (loop).
+Geometry: loop of ~0.75 km generated on the local OSM footpath network.
+Notes: APPROXIMATE: the research gives no mapped geometry and OSM has no trail object here, so this track is routed between best-known points. Verify on site.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="53.8649746" lon="27.5819608"><ele>194.5</ele></trkpt>
+      <trkpt lat="53.8644875" lon="27.5820807"><ele>193.8</ele></trkpt>
+      <trkpt lat="53.8639434" lon="27.5823921"><ele>193.3</ele></trkpt>
+      <trkpt lat="53.8637949" lon="27.5824823"><ele>193.3</ele></trkpt>
+      <trkpt lat="53.8633523" lon="27.5826754"><ele>191.4</ele></trkpt>
+      <trkpt lat="53.8629097" lon="27.5828685"><ele>189.5</ele></trkpt>
+      <trkpt lat="53.8626651" lon="27.582964"><ele>188.7</ele></trkpt>
+      <trkpt lat="53.8618016" lon="27.5832721"><ele>187.5</ele></trkpt>
+      <trkpt lat="53.8617473" lon="27.5832209"><ele>187.0</ele></trkpt>
+      <trkpt lat="53.8618016" lon="27.5832721"><ele>187.5</ele></trkpt>
+      <trkpt lat="53.8626651" lon="27.582964"><ele>188.7</ele></trkpt>
+      <trkpt lat="53.8629097" lon="27.5828685"><ele>189.5</ele></trkpt>
+      <trkpt lat="53.8633523" lon="27.5826754"><ele>191.4</ele></trkpt>
+      <trkpt lat="53.8637949" lon="27.5824823"><ele>193.3</ele></trkpt>
+      <trkpt lat="53.8639434" lon="27.5823921"><ele>193.3</ele></trkpt>
+      <trkpt lat="53.8644875" lon="27.5820807"><ele>193.8</ele></trkpt>
+      <trkpt lat="53.8649746" lon="27.5819608"><ele>194.5</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

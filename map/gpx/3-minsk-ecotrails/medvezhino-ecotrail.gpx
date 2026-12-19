@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Medvezhino ecotrail</name>
+    <desc>Half-loop through a former tree nursery with rare beech trees; good for Nordic walking. Dogs not allowed.
+Research says: 0.94-1.1 km. Generated track: 1.00 km, ascent ~3 m (loop).
+Geometry: loop of ~1.0 km generated on the local OSM footpath network.
+Access: Trolleybuses 7, 8, 9 to Lesopark Medvezhino.
+Notes: OSM tags only a 100 m piece of the trail (way 594244192, by Ponamarenko St), so this ~1 km loop is generated on the woodland paths there, kept south of the street. The research's coordinates are the forest park's centre, 2.4 km west. Verify on site.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <time>2026-12-19T15:01:01Z</time>
+    <keywords>Minsk, walking, minsk ecotrails</keywords>
+    <bounds minlat="53.8912776" minlon="27.474001" maxlat="53.8934445" maxlon="27.4790778"/>
+  </metadata>
+  <wpt lat="53.89345" lon="27.47906">
+    <name>Mapped ecotrail section (OSM way 594244192)</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Medvezhino ecotrail</name>
+    <cmt>Экатрапа Мядзвежына</cmt>
+    <desc>Half-loop through a former tree nursery with rare beech trees; good for Nordic walking. Dogs not allowed.
+Research says: 0.94-1.1 km. Generated track: 1.00 km, ascent ~3 m (loop).
+Geometry: loop of ~1.0 km generated on the local OSM footpath network.
+Access: Trolleybuses 7, 8, 9 to Lesopark Medvezhino.
+Notes: OSM tags only a 100 m piece of the trail (way 594244192, by Ponamarenko St), so this ~1 km loop is generated on the woodland paths there, kept south of the street. The research's coordinates are the forest park's centre, 2.4 km west. Verify on site.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="53.8934445" lon="27.4790778"><ele>233.0</ele></trkpt>
+      <trkpt lat="53.8933655" lon="27.4789175"><ele>233.0</ele></trkpt>
+      <trkpt lat="53.8931881" lon="27.4786668"><ele>232.6</ele></trkpt>
+      <trkpt lat="53.8930948" lon="27.4784987"><ele>232.3</ele></trkpt>
+      <trkpt lat="53.8930315" lon="27.4783439"><ele>232.3</ele></trkpt>
+      <trkpt lat="53.8929865" lon="27.4781252"><ele>232.0</ele></trkpt>
+      <trkpt lat="53.8930069" lon="27.4780194"><ele>231.7</ele></trkpt>
+      <trkpt lat="53.8930005" lon="27.4775149"><ele>230.8</ele></trkpt>
+      <trkpt lat="53.8929596" lon="27.4773541"><ele>230.5</ele></trkpt>
+      <trkpt lat="53.8929213" lon="27.4772036"><ele>230.2</ele></trkpt>
+      <trkpt lat="53.8927975" lon="27.4769194"><ele>229.7</ele></trkpt>
+      <trkpt lat="53.8926447" lon="27.4767626"><ele>229.3</ele></trkpt>
+      <trkpt lat="53.8926347" lon="27.4762491"><ele>229.2</ele></trkpt>
+      <trkpt lat="53.8926342" lon="27.4762252"><ele>228.9</ele></trkpt>
+      <trkpt lat="53.8922945" lon="27.4755129"><ele>228.5</ele></trkpt>
+      <trkpt lat="53.8921408" lon="27.4753207"><ele>228.7</ele></trkpt>
+      <trkpt lat="53.8920979" lon="27.4752694"><ele>228.7</ele></trkpt>
+      <trkpt lat="53.8919919" lon="27.4751476"><ele>229.2</ele></trkpt>
+      <trkpt lat="53.8919576" lon="27.4751725"><ele>229.2</ele></trkpt>
+      <trkpt lat="53.8916839" lon="27.4752715"><ele>229.5</ele></trkpt>
+      <trkpt lat="53.8916726" lon="27.4751232"><ele>229.5</ele></trkpt>
+      <trkpt lat="53.8915786" lon="27.4748033"><ele>229.7</ele></trkpt>
+      <trkpt lat="53.8914718" lon="27.4744539"><ele>229.6</ele></trkpt>
+      <trkpt lat="53.8912776" lon="27.4741238"><ele>229.6</ele></trkpt>
+      <trkpt lat="53.8917762" lon="27.4741141"><ele>230.4</ele></trkpt>
+      <trkpt lat="53.8919826" lon="27.4740787"><ele>230.4</ele></trkpt>
+      <trkpt lat="53.8924349" lon="27.474001"><ele>230.2</ele></trkpt>
+      <trkpt lat="53.8924593" lon="27.4742171"><ele>230.2</ele></trkpt>
+      <trkpt lat="53.8925214" lon="27.4745203"><ele>230.2</ele></trkpt>
+      <trkpt lat="53.892422" lon="27.4748195"><ele>230.1</ele></trkpt>
+      <trkpt lat="53.8922702" lon="27.4749712"><ele>230.1</ele></trkpt>
+      <trkpt lat="53.8921124" lon="27.4750805"><ele>229.8</ele></trkpt>
+      <trkpt lat="53.8920979" lon="27.4752694"><ele>229.5</ele></trkpt>
+      <trkpt lat="53.8921408" lon="27.4753207"><ele>229.4</ele></trkpt>
+      <trkpt lat="53.8922945" lon="27.4755129"><ele>229.1</ele></trkpt>
+      <trkpt lat="53.8926342" lon="27.4762252"><ele>229.1</ele></trkpt>
+      <trkpt lat="53.8926347" lon="27.4762491"><ele>229.2</ele></trkpt>
+      <trkpt lat="53.8926447" lon="27.4767626"><ele>229.3</ele></trkpt>
+      <trkpt lat="53.8927975" lon="27.4769194"><ele>229.7</ele></trkpt>
+      <trkpt lat="53.8929213" lon="27.4772036"><ele>230.2</ele></trkpt>
+      <trkpt lat="53.8929596" lon="27.4773541"><ele>230.5</ele></trkpt>
+      <trkpt lat="53.8930005" lon="27.4775149"><ele>230.8</ele></trkpt>
+      <trkpt lat="53.8930069" lon="27.4780194"><ele>231.7</ele></trkpt>
+      <trkpt lat="53.8929865" lon="27.4781252"><ele>232.0</ele></trkpt>
+      <trkpt lat="53.8930315" lon="27.4783439"><ele>232.3</ele></trkpt>
+      <trkpt lat="53.8930948" lon="27.4784987"><ele>232.3</ele></trkpt>
+      <trkpt lat="53.8931881" lon="27.4786668"><ele>232.6</ele></trkpt>
+      <trkpt lat="53.8933655" lon="27.4789175"><ele>233.0</ele></trkpt>
+      <trkpt lat="53.8934445" lon="27.4790778"><ele>233.0</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

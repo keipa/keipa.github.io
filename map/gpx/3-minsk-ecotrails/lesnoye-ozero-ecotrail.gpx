@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Lesnoye Ozero ecotrail (Stepyanka)</name>
+    <desc>Lakeside loop with animal-track games in Stepyanka forest park.
+Research says: 0.93 km. Generated track: 0.93 km, ascent ~8 m (loop).
+Geometry: loop of ~0.93 km generated on the local OSM footpath network.
+Notes: Loop generated on the mapped paths at this site to match the research length.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <time>2026-12-19T13:48:35Z</time>
+    <keywords>Minsk, walking, minsk ecotrails</keywords>
+    <bounds minlat="53.9056581" minlon="27.665145" maxlat="53.9089458" maxlon="27.6683264"/>
+  </metadata>
+  <wpt lat="53.90621" lon="27.66749">
+    <name>Lesnoye Ozero info board</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Lesnoye Ozero ecotrail (Stepyanka)</name>
+    <cmt>Экалагічная сцежка «Лясное возера»</cmt>
+    <desc>Lakeside loop with animal-track games in Stepyanka forest park.
+Research says: 0.93 km. Generated track: 0.93 km, ascent ~8 m (loop).
+Geometry: loop of ~0.93 km generated on the local OSM footpath network.
+Notes: Loop generated on the mapped paths at this site to match the research length.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="53.9063679" lon="27.6675918"><ele>221.8</ele></trkpt>
+      <trkpt lat="53.9067844" lon="27.6681165"><ele>222.6</ele></trkpt>
+      <trkpt lat="53.9069632" lon="27.6683264"><ele>223.2</ele></trkpt>
+      <trkpt lat="53.9070898" lon="27.6679583"><ele>225.1</ele></trkpt>
+      <trkpt lat="53.9075365" lon="27.6678282"><ele>226.2</ele></trkpt>
+      <trkpt lat="53.9078093" lon="27.6679395"><ele>226.5</ele></trkpt>
+      <trkpt lat="53.9078571" lon="27.667959"><ele>226.5</ele></trkpt>
+      <trkpt lat="53.9079777" lon="27.6680082"><ele>226.7</ele></trkpt>
+      <trkpt lat="53.9084056" lon="27.6681014"><ele>226.2</ele></trkpt>
+      <trkpt lat="53.9088031" lon="27.6680849"><ele>226.5</ele></trkpt>
+      <trkpt lat="53.9089226" lon="27.6681926"><ele>226.4</ele></trkpt>
+      <trkpt lat="53.9089458" lon="27.6682605"><ele>226.4</ele></trkpt>
+      <trkpt lat="53.9089226" lon="27.6681926"><ele>226.4</ele></trkpt>
+      <trkpt lat="53.9088031" lon="27.6680849"><ele>227.1</ele></trkpt>
+      <trkpt lat="53.9085635" lon="27.6676543"><ele>227.4</ele></trkpt>
+      <trkpt lat="53.908336" lon="27.6670433"><ele>229.4</ele></trkpt>
+      <trkpt lat="53.9080185" lon="27.6668521"><ele>229.6</ele></trkpt>
+      <trkpt lat="53.9076791" lon="27.6665518"><ele>228.6</ele></trkpt>
+      <trkpt lat="53.9074248" lon="27.6664013"><ele>227.4</ele></trkpt>
+      <trkpt lat="53.9072006" lon="27.6661285"><ele>226.8</ele></trkpt>
+      <trkpt lat="53.907146" lon="27.6660802"><ele>226.8</ele></trkpt>
+      <trkpt lat="53.9067794" lon="27.6656595"><ele>225.2</ele></trkpt>
+      <trkpt lat="53.9063209" lon="27.6652652"><ele>221.0</ele></trkpt>
+      <trkpt lat="53.9061199" lon="27.665145"><ele>221.0</ele></trkpt>
+      <trkpt lat="53.9059444" lon="27.6652007"><ele>219.2</ele></trkpt>
+      <trkpt lat="53.9058353" lon="27.6654006"><ele>218.7</ele></trkpt>
+      <trkpt lat="53.9057162" lon="27.6656189"><ele>218.2</ele></trkpt>
+      <trkpt lat="53.9056581" lon="27.6657254"><ele>218.2</ele></trkpt>
+      <trkpt lat="53.9057394" lon="27.6663628"><ele>217.1</ele></trkpt>
+      <trkpt lat="53.905806" lon="27.6664569"><ele>217.1</ele></trkpt>
+      <trkpt lat="53.9058634" lon="27.6666194"><ele>216.9</ele></trkpt>
+      <trkpt lat="53.9058985" lon="27.6668239"><ele>216.6</ele></trkpt>
+      <trkpt lat="53.9058831" lon="27.666981"><ele>216.6</ele></trkpt>
+      <trkpt lat="53.9063679" lon="27.6675918"><ele>216.4</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Syabrynsky Perekrestok ecotrail (Naliboki)</name>
+    <desc>Three biotopes (forest, flood meadow, boardwalked marsh) by the Tyakovo tract.
+Research says: 960 m. Generated track: 1.04 km, ascent ~9 m (loop).
+Geometry: OSM relation 18642204 (Экалагічная сцежка "Сябрыньскае скрыжаванне").
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <link href="https://www.openstreetmap.org/relation/18642204"><text>OpenStreetMap source</text></link>
+    <time>2026-12-19T13:27:41Z</time>
+    <keywords>Minsk, walking, long distance and naliboki</keywords>
+    <bounds minlat="53.9803493" minlon="26.383482" maxlat="53.9823515" maxlon="26.3887847"/>
+  </metadata>
+  <wpt lat="53.9818542" lon="26.383717">
+    <name>Start</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Syabrynsky Perekrestok ecotrail (Naliboki)</name>
+    <cmt>Экалагічная сцежка «Сябрыньскае скрыжаванне»</cmt>
+    <desc>Three biotopes (forest, flood meadow, boardwalked marsh) by the Tyakovo tract.
+Research says: 960 m. Generated track: 1.04 km, ascent ~9 m (loop).
+Geometry: OSM relation 18642204 (Экалагічная сцежка "Сябрыньскае скрыжаванне").
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="53.9818542" lon="26.383717"><ele>155.7</ele></trkpt>
+      <trkpt lat="53.9819251" lon="26.3843697"><ele>155.1</ele></trkpt>
+      <trkpt lat="53.9820455" lon="26.3856956"><ele>153.8</ele></trkpt>
+      <trkpt lat="53.9821128" lon="26.3870967"><ele>152.0</ele></trkpt>
+      <trkpt lat="53.982305" lon="26.3881132"><ele>150.8</ele></trkpt>
+      <trkpt lat="53.9823515" lon="26.3885872"><ele>150.8</ele></trkpt>
+      <trkpt lat="53.9814679" lon="26.3887132"><ele>149.5</ele></trkpt>
+      <trkpt lat="53.9808105" lon="26.3887847"><ele>148.6</ele></trkpt>
+      <trkpt lat="53.9807957" lon="26.3887304"><ele>148.8</ele></trkpt>
+      <trkpt lat="53.9807699" lon="26.3886069"><ele>149.0</ele></trkpt>
+      <trkpt lat="53.980723" lon="26.3884087"><ele>149.4</ele></trkpt>
+      <trkpt lat="53.980658" lon="26.3882075"><ele>149.6</ele></trkpt>
+      <trkpt lat="53.9806148" lon="26.3880622"><ele>149.6</ele></trkpt>
+      <trkpt lat="53.9805583" lon="26.3879065"><ele>149.9</ele></trkpt>
+      <trkpt lat="53.980498" lon="26.3877631"><ele>150.3</ele></trkpt>
+      <trkpt lat="53.9804172" lon="26.3875613"><ele>150.7</ele></trkpt>
+      <trkpt lat="53.9803898" lon="26.3874224"><ele>151.6</ele></trkpt>
+      <trkpt lat="53.9803843" lon="26.3873607"><ele>152.1</ele></trkpt>
+      <trkpt lat="53.9803853" lon="26.3872415"><ele>152.6</ele></trkpt>
+      <trkpt lat="53.980394" lon="26.3871661"><ele>152.6</ele></trkpt>
+      <trkpt lat="53.9804787" lon="26.3869088"><ele>153.2</ele></trkpt>
+      <trkpt lat="53.9805846" lon="26.3866672"><ele>154.4</ele></trkpt>
+      <trkpt lat="53.9806296" lon="26.3865801"><ele>154.9</ele></trkpt>
+      <trkpt lat="53.9807076" lon="26.3863328"><ele>155.5</ele></trkpt>
+      <trkpt lat="53.9807465" lon="26.3862123"><ele>156.0</ele></trkpt>
+      <trkpt lat="53.9807634" lon="26.3861174"><ele>156.0</ele></trkpt>
+      <trkpt lat="53.9807662" lon="26.3860294"><ele>156.4</ele></trkpt>
+      <trkpt lat="53.9807442" lon="26.3859262"><ele>156.9</ele></trkpt>
+      <trkpt lat="53.9806579" lon="26.3857152"><ele>157.6</ele></trkpt>
+      <trkpt lat="53.9805549" lon="26.3854732"><ele>157.9</ele></trkpt>
+      <trkpt lat="53.980515" lon="26.3853662"><ele>157.9</ele></trkpt>
+      <trkpt lat="53.980442" lon="26.385127"><ele>158.1</ele></trkpt>
+      <trkpt lat="53.9803912" lon="26.3848645"><ele>158.2</ele></trkpt>
+      <trkpt lat="53.9803493" lon="26.3845726"><ele>158.2</ele></trkpt>
+      <trkpt lat="53.980352" lon="26.3842407"><ele>158.2</ele></trkpt>
+      <trkpt lat="53.9803559" lon="26.3841254"><ele>158.2</ele></trkpt>
+      <trkpt lat="53.980381" lon="26.3838173"><ele>158.1</ele></trkpt>
+      <trkpt lat="53.980383" lon="26.38364"><ele>158.1</ele></trkpt>
+      <trkpt lat="53.980841" lon="26.3835955"><ele>157.1</ele></trkpt>
+      <trkpt lat="53.981299" lon="26.383551"><ele>156.2</ele></trkpt>
+      <trkpt lat="53.981796" lon="26.383482"><ele>156.2</ele></trkpt>
+      <trkpt lat="53.981854" lon="26.383717"><ele>156.2</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

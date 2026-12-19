@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Legends of Belarusian Flora (Central Botanical Garden)</name>
+    <desc>Short botanical-garden trail.
+Research says: ~400 m. Generated track: 0.51 km, ascent ~0 m (one-way).
+Geometry: OSM relation 16712686 (Экалагічная сцежка «Легенды беларускай флоры»).
+Access: Botanical Garden (paid entry).
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <link href="https://www.openstreetmap.org/relation/16712686"><text>OpenStreetMap source</text></link>
+    <time>2026-12-19T13:27:41Z</time>
+    <keywords>Minsk, walking, minsk ecotrails</keywords>
+    <bounds minlat="53.910993" minlon="27.6122873" maxlat="53.9138405" maxlon="27.614352"/>
+  </metadata>
+  <wpt lat="53.9119063" lon="27.6122873">
+    <name>Start</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="53.9138405" lon="27.6134464">
+    <name>Finish</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Legends of Belarusian Flora (Central Botanical Garden)</name>
+    <cmt>Экалагічная сцежка «Легенды беларускай флоры»</cmt>
+    <desc>Short botanical-garden trail.
+Research says: ~400 m. Generated track: 0.51 km, ascent ~0 m (one-way).
+Geometry: OSM relation 16712686 (Экалагічная сцежка «Легенды беларускай флоры»).
+Access: Botanical Garden (paid entry).
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="53.9119063" lon="27.6122873"><ele>212.9</ele></trkpt>
+      <trkpt lat="53.9116538" lon="27.6130843"><ele>212.3</ele></trkpt>
+      <trkpt lat="53.9115053" lon="27.6136422"><ele>211.8</ele></trkpt>
+      <trkpt lat="53.9112146" lon="27.6140392"><ele>211.0</ele></trkpt>
+      <trkpt lat="53.910993" lon="27.614352"><ele>210.9</ele></trkpt>
+      <trkpt lat="53.911505" lon="27.613642"><ele>211.0</ele></trkpt>
+      <trkpt lat="53.9123424" lon="27.6135777"><ele>212.2</ele></trkpt>
+      <trkpt lat="53.9131799" lon="27.6135135"><ele>213.5</ele></trkpt>
+      <trkpt lat="53.9138405" lon="27.6134464"><ele>213.5</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Mount Mayak (335 m)</name>
+    <desc>Out-and-back to the Mayak summit and observation tower.
+Research says: custom summit route. Generated track: 2.65 km, ascent ~48 m (out-and-back).
+Geometry: BRouter 'hiking-beta' routing on OSM through 2 points.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <time>2026-12-19T13:27:41Z</time>
+    <keywords>Minsk, walking, summits</keywords>
+    <bounds minlat="54.045033" minlon="27.143564" maxlat="54.052288" maxlon="27.156217"/>
+  </metadata>
+  <wpt lat="54.05228" lon="27.15591">
+    <name>Shapavaly</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="54.04503" lon="27.14506">
+    <name>Mount Mayak 335 m</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Mount Mayak (335 m)</name>
+    <cmt>Гара Маяк (Шапавалы)</cmt>
+    <desc>Out-and-back to the Mayak summit and observation tower.
+Research says: custom summit route. Generated track: 2.65 km, ascent ~48 m (out-and-back).
+Geometry: BRouter 'hiking-beta' routing on OSM through 2 points.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="54.052288" lon="27.155956"><ele>292.6</ele></trkpt>
+      <trkpt lat="54.051836" lon="27.156193"><ele>292.2</ele></trkpt>
+      <trkpt lat="54.05172" lon="27.156217"><ele>292.2</ele></trkpt>
+      <trkpt lat="54.051617" lon="27.156209"><ele>292.2</ele></trkpt>
+      <trkpt lat="54.051489" lon="27.156147"><ele>292.2</ele></trkpt>
+      <trkpt lat="54.051384" lon="27.156059"><ele>291.6</ele></trkpt>
+      <trkpt lat="54.051278" lon="27.155915"><ele>291.1</ele></trkpt>
+      <trkpt lat="54.050668" lon="27.154874"><ele>288.5</ele></trkpt>
+      <trkpt lat="54.050317" lon="27.15431"><ele>287.5</ele></trkpt>
+      <trkpt lat="54.050008" lon="27.153892"><ele>287.5</ele></trkpt>
+      <trkpt lat="54.049671" lon="27.153478"><ele>287.8</ele></trkpt>
+      <trkpt lat="54.049241" lon="27.153"><ele>288.1</ele></trkpt>
+      <trkpt lat="54.0486305" lon="27.1523905"><ele>290.6</ele></trkpt>
+      <trkpt lat="54.04802" lon="27.151781"><ele>293.2</ele></trkpt>
+      <trkpt lat="54.047974" lon="27.15166"><ele>293.2</ele></trkpt>
+      <trkpt lat="54.047942" lon="27.151509"><ele>293.2</ele></trkpt>
+      <trkpt lat="54.0479095" lon="27.1506785"><ele>295.9</ele></trkpt>
+      <trkpt lat="54.047877" lon="27.149848"><ele>298.5</ele></trkpt>
+      <trkpt lat="54.04786" lon="27.149003"><ele>302.2</ele></trkpt>
+      <trkpt lat="54.047843" lon="27.148158"><ele>306.0</ele></trkpt>
+      <trkpt lat="54.047846" lon="27.147829"><ele>306.0</ele></trkpt>
+      <trkpt lat="54.047841" lon="27.147528"><ele>306.0</ele></trkpt>
+      <trkpt lat="54.047829" lon="27.147296"><ele>306.9</ele></trkpt>
+      <trkpt lat="54.047691" lon="27.145862"><ele>310.6</ele></trkpt>
+      <trkpt lat="54.047553" lon="27.144951"><ele>315.1</ele></trkpt>
+      <trkpt lat="54.04682" lon="27.144502"><ele>320.8</ele></trkpt>
+      <trkpt lat="54.046408" lon="27.144249"><ele>324.4</ele></trkpt>
+      <trkpt lat="54.045789" lon="27.1439065"><ele>328.9</ele></trkpt>
+      <trkpt lat="54.04517" lon="27.143564"><ele>333.3</ele></trkpt>
+      <trkpt lat="54.045033" lon="27.143798"><ele>333.3</ele></trkpt>
+      <trkpt lat="54.04517" lon="27.143564"><ele>333.3</ele></trkpt>
+      <trkpt lat="54.045789" lon="27.1439065"><ele>328.9</ele></trkpt>
+      <trkpt lat="54.046408" lon="27.144249"><ele>324.4</ele></trkpt>
+      <trkpt lat="54.04682" lon="27.144502"><ele>320.8</ele></trkpt>
+      <trkpt lat="54.047553" lon="27.144951"><ele>315.1</ele></trkpt>
+      <trkpt lat="54.047691" lon="27.145862"><ele>310.6</ele></trkpt>
+      <trkpt lat="54.047829" lon="27.147296"><ele>306.9</ele></trkpt>
+      <trkpt lat="54.047841" lon="27.147528"><ele>306.0</ele></trkpt>
+      <trkpt lat="54.047846" lon="27.147829"><ele>306.0</ele></trkpt>
+      <trkpt lat="54.047843" lon="27.148158"><ele>306.0</ele></trkpt>
+      <trkpt lat="54.04786" lon="27.149003"><ele>302.2</ele></trkpt>
+      <trkpt lat="54.047877" lon="27.149848"><ele>298.5</ele></trkpt>
+      <trkpt lat="54.0479095" lon="27.1506785"><ele>295.9</ele></trkpt>
+      <trkpt lat="54.047942" lon="27.151509"><ele>293.2</ele></trkpt>
+      <trkpt lat="54.047974" lon="27.15166"><ele>293.2</ele></trkpt>
+      <trkpt lat="54.04802" lon="27.151781"><ele>293.2</ele></trkpt>
+      <trkpt lat="54.0486305" lon="27.1523905"><ele>290.6</ele></trkpt>
+      <trkpt lat="54.049241" lon="27.153"><ele>288.1</ele></trkpt>
+      <trkpt lat="54.049671" lon="27.153478"><ele>287.8</ele></trkpt>
+      <trkpt lat="54.050008" lon="27.153892"><ele>287.5</ele></trkpt>
+      <trkpt lat="54.050317" lon="27.15431"><ele>287.5</ele></trkpt>
+      <trkpt lat="54.050668" lon="27.154874"><ele>288.5</ele></trkpt>
+      <trkpt lat="54.051278" lon="27.155915"><ele>291.1</ele></trkpt>
+      <trkpt lat="54.051384" lon="27.156059"><ele>291.6</ele></trkpt>
+      <trkpt lat="54.051489" lon="27.156147"><ele>292.2</ele></trkpt>
+      <trkpt lat="54.051617" lon="27.156209"><ele>292.2</ele></trkpt>
+      <trkpt lat="54.05172" lon="27.156217"><ele>292.2</ele></trkpt>
+      <trkpt lat="54.051836" lon="27.156193"><ele>292.2</ele></trkpt>
+      <trkpt lat="54.052288" lon="27.155956"><ele>292.8</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

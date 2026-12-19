@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Holy Springs (Svyatye Krinitsy) boardwalk</name>
+    <desc>Wooden staircase and boardwalk through marshy forest to sacred springs.
+Research says: 350 m. Generated track: 0.24 km, ascent ~3 m (network).
+Geometry: OSM ways named ~'Святыя крыніцы' (15 ways).
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <time>2026-12-19T13:27:41Z</time>
+    <keywords>Minsk, walking, suburban day hikes</keywords>
+    <bounds minlat="54.2011268" minlon="27.3831082" maxlat="54.2014266" maxlon="27.3854037"/>
+  </metadata>
+  <wpt lat="54.2014266" lon="27.3831082">
+    <name>Start</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="54.2012447" lon="27.3843842">
+    <name>Finish</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Holy Springs (Svyatye Krinitsy) boardwalk</name>
+    <cmt>Экасцежка «Святыя крыніцы»</cmt>
+    <desc>Wooden staircase and boardwalk through marshy forest to sacred springs.
+Research says: 350 m. Generated track: 0.24 km, ascent ~3 m (network).
+Geometry: OSM ways named ~'Святыя крыніцы' (15 ways).
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="54.2014266" lon="27.3831082"><ele>215.5</ele></trkpt>
+      <trkpt lat="54.2013975" lon="27.3831564"><ele>215.5</ele></trkpt>
+      <trkpt lat="54.2013834" lon="27.3831915"><ele>215.5</ele></trkpt>
+      <trkpt lat="54.2013606" lon="27.3832213"><ele>215.5</ele></trkpt>
+      <trkpt lat="54.2013259" lon="27.3832175"><ele>215.5</ele></trkpt>
+      <trkpt lat="54.2013267" lon="27.3834483"><ele>215.7</ele></trkpt>
+      <trkpt lat="54.2012604" lon="27.3836511"><ele>215.8</ele></trkpt>
+      <trkpt lat="54.2012448" lon="27.3837831"><ele>215.8</ele></trkpt>
+      <trkpt lat="54.2012257" lon="27.3838609"><ele>215.9</ele></trkpt>
+      <trkpt lat="54.2012025" lon="27.3839263"><ele>215.9</ele></trkpt>
+      <trkpt lat="54.2011941" lon="27.3839667"><ele>215.9</ele></trkpt>
+      <trkpt lat="54.2011918" lon="27.3839759"><ele>215.9</ele></trkpt>
+      <trkpt lat="54.2011898" lon="27.3839963"><ele>216.1</ele></trkpt>
+      <trkpt lat="54.2011945" lon="27.3840732"><ele>216.1</ele></trkpt>
+      <trkpt lat="54.2011912" lon="27.3842009"><ele>216.1</ele></trkpt>
+      <trkpt lat="54.2012314" lon="27.3842963"><ele>216.3</ele></trkpt>
+      <trkpt lat="54.2012447" lon="27.3843842"><ele>216.4</ele></trkpt>
+      <trkpt lat="54.2012459" lon="27.3846545"><ele>217.2</ele></trkpt>
+      <trkpt lat="54.2012339" lon="27.3847136"><ele>217.6</ele></trkpt>
+      <trkpt lat="54.2012617" lon="27.3847641"><ele>217.8</ele></trkpt>
+      <trkpt lat="54.2012569" lon="27.3848673"><ele>217.8</ele></trkpt>
+      <trkpt lat="54.2012556" lon="27.3849896"><ele>217.9</ele></trkpt>
+      <trkpt lat="54.2012234" lon="27.3850761"><ele>218.0</ele></trkpt>
+      <trkpt lat="54.2011588" lon="27.3851986"><ele>218.2</ele></trkpt>
+      <trkpt lat="54.2011268" lon="27.3854037"><ele>218.8</ele></trkpt>
+      <trkpt lat="54.2012096" lon="27.3850981"><ele>219.4</ele></trkpt>
+      <trkpt lat="54.2012234" lon="27.3850761"><ele>219.6</ele></trkpt>
+      <trkpt lat="54.2012561" lon="27.384906"><ele>219.8</ele></trkpt>
+      <trkpt lat="54.201257" lon="27.384867"><ele>219.8</ele></trkpt>
+      <trkpt lat="54.201262" lon="27.384764"><ele>219.8</ele></trkpt>
+      <trkpt lat="54.201234" lon="27.384714"><ele>220.0</ele></trkpt>
+      <trkpt lat="54.201246" lon="27.384655"><ele>220.2</ele></trkpt>
+      <trkpt lat="54.201247" lon="27.384414"><ele>221.1</ele></trkpt>
+      <trkpt lat="54.2012447" lon="27.3843842"><ele>221.1</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

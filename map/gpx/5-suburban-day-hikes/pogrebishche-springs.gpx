@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Pogrebishchenskiye Rodniki springs walk</name>
+    <desc>Boardwalk-and-bridge educational walk across forest springs (Yurkovichi forestry).
+Research says: ~1.2 km. Generated track: 1.29 km, ascent ~9 m (out-and-back).
+Geometry: BRouter 'hiking-beta' routing on OSM through 2 points.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <time>2026-12-19T13:27:41Z</time>
+    <keywords>Minsk, walking, suburban day hikes</keywords>
+    <bounds minlat="54.256093" minlon="28.014626" maxlat="54.25868" maxlon="28.020926"/>
+  </metadata>
+  <wpt lat="54.256093" lon="28.020926">
+    <name>Start</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="54.25547" lon="28.02054">
+    <name>Pahrabishcha</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="54.25861" lon="28.0154">
+    <name>Pogrebishche springs</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Pogrebishchenskiye Rodniki springs walk</name>
+    <cmt>Паграбішчаўскія крыніцы</cmt>
+    <desc>Boardwalk-and-bridge educational walk across forest springs (Yurkovichi forestry).
+Research says: ~1.2 km. Generated track: 1.29 km, ascent ~9 m (out-and-back).
+Geometry: BRouter 'hiking-beta' routing on OSM through 2 points.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="54.256093" lon="28.020926"><ele>181.2</ele></trkpt>
+      <trkpt lat="54.256235" lon="28.020261"><ele>181.2</ele></trkpt>
+      <trkpt lat="54.256435" lon="28.019531"><ele>181.2</ele></trkpt>
+      <trkpt lat="54.256605" lon="28.018952"><ele>181.3</ele></trkpt>
+      <trkpt lat="54.256692" lon="28.018555"><ele>181.7</ele></trkpt>
+      <trkpt lat="54.256828" lon="28.017713"><ele>182.1</ele></trkpt>
+      <trkpt lat="54.256836" lon="28.01755"><ele>182.1</ele></trkpt>
+      <trkpt lat="54.25679" lon="28.017168"><ele>182.3</ele></trkpt>
+      <trkpt lat="54.256787" lon="28.016868"><ele>182.6</ele></trkpt>
+      <trkpt lat="54.256811" lon="28.016503"><ele>182.8</ele></trkpt>
+      <trkpt lat="54.257006" lon="28.015315"><ele>185.9</ele></trkpt>
+      <trkpt lat="54.257138" lon="28.014805"><ele>186.9</ele></trkpt>
+      <trkpt lat="54.257132" lon="28.014626"><ele>186.9</ele></trkpt>
+      <trkpt lat="54.257639" lon="28.015025"><ele>188.5</ele></trkpt>
+      <trkpt lat="54.258091" lon="28.015723"><ele>190.1</ele></trkpt>
+      <trkpt lat="54.258168" lon="28.015827"><ele>190.1</ele></trkpt>
+      <trkpt lat="54.258231" lon="28.015914"><ele>190.1</ele></trkpt>
+      <trkpt lat="54.258312" lon="28.015996"><ele>190.2</ele></trkpt>
+      <trkpt lat="54.258401" lon="28.015971"><ele>190.5</ele></trkpt>
+      <trkpt lat="54.25868" lon="28.015529"><ele>190.1</ele></trkpt>
+      <trkpt lat="54.258401" lon="28.015971"><ele>190.5</ele></trkpt>
+      <trkpt lat="54.258312" lon="28.015996"><ele>190.2</ele></trkpt>
+      <trkpt lat="54.258231" lon="28.015914"><ele>190.1</ele></trkpt>
+      <trkpt lat="54.258168" lon="28.015827"><ele>190.1</ele></trkpt>
+      <trkpt lat="54.258091" lon="28.015723"><ele>190.1</ele></trkpt>
+      <trkpt lat="54.257639" lon="28.015025"><ele>188.5</ele></trkpt>
+      <trkpt lat="54.257132" lon="28.014626"><ele>186.9</ele></trkpt>
+      <trkpt lat="54.257138" lon="28.014805"><ele>186.9</ele></trkpt>
+      <trkpt lat="54.257006" lon="28.015315"><ele>185.9</ele></trkpt>
+      <trkpt lat="54.256811" lon="28.016503"><ele>182.8</ele></trkpt>
+      <trkpt lat="54.256787" lon="28.016868"><ele>182.6</ele></trkpt>
+      <trkpt lat="54.25679" lon="28.017168"><ele>182.3</ele></trkpt>
+      <trkpt lat="54.256836" lon="28.01755"><ele>182.1</ele></trkpt>
+      <trkpt lat="54.256828" lon="28.017713"><ele>182.1</ele></trkpt>
+      <trkpt lat="54.256692" lon="28.018555"><ele>181.7</ele></trkpt>
+      <trkpt lat="54.256605" lon="28.018952"><ele>181.3</ele></trkpt>
+      <trkpt lat="54.256435" lon="28.019531"><ele>181.3</ele></trkpt>
+      <trkpt lat="54.256235" lon="28.020261"><ele>181.4</ele></trkpt>
+      <trkpt lat="54.256093" lon="28.020926"><ele>181.6</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

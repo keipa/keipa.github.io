@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx-route-builder (OpenStreetMap + BRouter)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Dubki ecotrail (Kurasovshchina)</name>
+    <desc>Short ecotrail with grass and bird boards west of Kurasovshchina.
+Research says: not stated. Generated track: 0.40 km, ascent ~0 m (one-way).
+Geometry: OSM relation 15473615 (Экалагічная сцежка).
+Notes: Research gives only 'Dubki (Kazintsa St 49a)'. This is the unnamed OSM ecotrail relation 15473615 nearest to Kazintsa St; confirm it is the same trail.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <copyright author="OpenStreetMap contributors">
+      <year>2026</year>
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
+    </copyright>
+    <link href="https://www.openstreetmap.org/relation/15473615"><text>OpenStreetMap source</text></link>
+    <time>2026-12-19T13:27:41Z</time>
+    <keywords>Minsk, walking, minsk ecotrails</keywords>
+    <bounds minlat="53.854525" minlon="27.4942171" maxlat="53.8573457" maxlon="27.4959513"/>
+  </metadata>
+  <wpt lat="53.854525" lon="27.4945376">
+    <name>Start</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="53.8573457" lon="27.4959513">
+    <name>Finish</name>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Dubki ecotrail (Kurasovshchina)</name>
+    <cmt>Экалагічная сцежка (Дубкі)</cmt>
+    <desc>Short ecotrail with grass and bird boards west of Kurasovshchina.
+Research says: not stated. Generated track: 0.40 km, ascent ~0 m (one-way).
+Geometry: OSM relation 15473615 (Экалагічная сцежка).
+Notes: Research gives only 'Dubki (Kazintsa St 49a)'. This is the unnamed OSM ecotrail relation 15473615 nearest to Kazintsa St; confirm it is the same trail.
+Map data (c) OpenStreetMap contributors, ODbL. Elevation: SRTM (BRouter / OpenTopoData), smoothed.</desc>
+    <src>OpenStreetMap</src>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="53.854525" lon="27.4945376"><ele>208.3</ele></trkpt>
+      <trkpt lat="53.8546164" lon="27.4943643"><ele>208.2</ele></trkpt>
+      <trkpt lat="53.8547031" lon="27.4942906"><ele>208.2</ele></trkpt>
+      <trkpt lat="53.8547886" lon="27.4942303"><ele>208.2</ele></trkpt>
+      <trkpt lat="53.8548992" lon="27.4942171"><ele>208.1</ele></trkpt>
+      <trkpt lat="53.8549864" lon="27.4942778"><ele>208.1</ele></trkpt>
+      <trkpt lat="53.8550379" lon="27.4944067"><ele>208.1</ele></trkpt>
+      <trkpt lat="53.8551498" lon="27.4944902"><ele>208.1</ele></trkpt>
+      <trkpt lat="53.8552348" lon="27.494566"><ele>208.1</ele></trkpt>
+      <trkpt lat="53.8553265" lon="27.4947481"><ele>208.0</ele></trkpt>
+      <trkpt lat="53.8554339" lon="27.4949302"><ele>207.9</ele></trkpt>
+      <trkpt lat="53.8554787" lon="27.4950288"><ele>207.9</ele></trkpt>
+      <trkpt lat="53.8555413" lon="27.4951767"><ele>207.8</ele></trkpt>
+      <trkpt lat="53.8555324" lon="27.4953361"><ele>207.8</ele></trkpt>
+      <trkpt lat="53.8555077" lon="27.4954878"><ele>207.8</ele></trkpt>
+      <trkpt lat="53.8555413" lon="27.4956585"><ele>207.9</ele></trkpt>
+      <trkpt lat="53.8556039" lon="27.4958519"><ele>208.0</ele></trkpt>
+      <trkpt lat="53.855637" lon="27.4958973"><ele>208.0</ele></trkpt>
+      <trkpt lat="53.8556599" lon="27.495908"><ele>208.0</ele></trkpt>
+      <trkpt lat="53.8556892" lon="27.4959134"><ele>208.0</ele></trkpt>
+      <trkpt lat="53.8557225" lon="27.4958975"><ele>208.1</ele></trkpt>
+      <trkpt lat="53.8557628" lon="27.4958671"><ele>208.1</ele></trkpt>
+      <trkpt lat="53.8558724" lon="27.4957192"><ele>208.3</ele></trkpt>
+      <trkpt lat="53.8559539" lon="27.4956417"><ele>208.6</ele></trkpt>
+      <trkpt lat="53.856111" lon="27.4955932"><ele>208.7</ele></trkpt>
+      <trkpt lat="53.8562497" lon="27.4955519"><ele>208.9</ele></trkpt>
+      <trkpt lat="53.8563568" lon="27.49549"><ele>209.0</ele></trkpt>
+      <trkpt lat="53.8565531" lon="27.4954837"><ele>209.5</ele></trkpt>
+      <trkpt lat="53.8566272" lon="27.4954794"><ele>209.7</ele></trkpt>
+      <trkpt lat="53.8566861" lon="27.4954754"><ele>209.7</ele></trkpt>
+      <trkpt lat="53.8567721" lon="27.4954796"><ele>209.8</ele></trkpt>
+      <trkpt lat="53.8568279" lon="27.4954978"><ele>209.8</ele></trkpt>
+      <trkpt lat="53.8569884" lon="27.4955964"><ele>210.0</ele></trkpt>
+      <trkpt lat="53.8570963" lon="27.4957359"><ele>210.1</ele></trkpt>
+      <trkpt lat="53.8571507" lon="27.4957616"><ele>210.3</ele></trkpt>
+      <trkpt lat="53.8572299" lon="27.4958091"><ele>210.4</ele></trkpt>
+      <trkpt lat="53.8573457" lon="27.4959513"><ele>210.4</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
